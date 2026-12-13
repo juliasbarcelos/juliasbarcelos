@@ -1,3 +1,4 @@
+![Julia Barcelos — Application Support](banner.png)
 
 # Olá, sou a Julia Barcelos! 
 
