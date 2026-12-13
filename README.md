@@ -157,10 +157,12 @@ Integrar uma equipa de Suporte Aplicacional, Suporte Técnico ou IT Operations, 
 
 ##  Contactos profissionais
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/juliasbarcelos)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliasbarcelos)
 
-[![Portfolio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://proud-elf-10f.notion.site/Julia-Barcelos-Application-Support-Portfolio-3f81adac609b803ba71ce1ab1cb7297e)
+[![Notion](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://proud-elf-10f.notion.site/Julia-Barcelos-Application-Support-Portfolio-3f81adac609b803ba71ce1ab1cb7297e)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juliasbarc@gmail.com)
+[![Gmail](https://img.shields.io/badge/Enviar_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=juliasbarc@gmail.com)
+
+**E-mail:** juliasbarc@gmail.com
 
 ---
